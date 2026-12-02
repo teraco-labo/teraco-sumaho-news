@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Thu, 26 Nov 2026 04:08:01 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 04:08:02 +0900</lastBuildDate>
+  <item>
+    <title>第18回 相手のリストから自分をそっと隠す　LINEの「プレミアムブロック」</title>
+    <itunes:title>第18回 相手のリストから自分をそっと隠す　LINEの「プレミアムブロック」</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-03/</link>
+    <description>今日のテーマ：LINEラボでプレミアムブロックをオンにして、使ってみる。きっかけのニュース：LINEヤフーが2026年12月1日、相手の友だちリストからも自分を隠せる「プレミアムブロック」を、12月2日から「LINEラボ」で先行無料提供すると発表。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-03/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：LINEラボでプレミアムブロックをオンにして、使ってみる。きっかけのニュース：LINEヤフーが2026年12月1日、相手の友だちリストからも自分を隠せる「プレミアムブロック」を、12月2日から「LINEラボ」で先行無料提供すると発表。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-03/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-03/audio.mp3?v=0f529a9c" length="2728011" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-03/audio.mp3</guid>
+    <pubDate>Thu, 03 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:04:33</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第17回 レジ前ですっと選ぶ　PayPayの「支払い方法」を切りかえよう</title>
     <itunes:title>第17回 レジ前ですっと選ぶ　PayPayの「支払い方法」を切りかえよう</itunes:title>
