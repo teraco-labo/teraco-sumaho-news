@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Thu, 03 Dec 2026 04:08:02 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 04:08:11 +0900</lastBuildDate>
+  <item>
+    <title>第19回 トークでAIに頼める　LINEの新しい「お願い」を使ってみよう</title>
+    <itunes:title>第19回 トークでAIに頼める　LINEの新しい「お願い」を使ってみよう</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-08/</link>
+    <description>今日のテーマ：LINEのトークで「お願い」を開いて、AIに小さな頼みごとをしてみる。きっかけのニュース：LINEヤフーが2026年12月7日、LINEのトークでAI「Agent i」を呼び出せる「お願い」機能の提供を始めたと発表。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-08/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：LINEのトークで「お願い」を開いて、AIに小さな頼みごとをしてみる。きっかけのニュース：LINEヤフーが2026年12月7日、LINEのトークでAI「Agent i」を呼び出せる「お願い」機能の提供を始めたと発表。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-08/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-08/audio.mp3?v=ddf5c944" length="2616991" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-08/audio.mp3</guid>
+    <pubDate>Tue, 08 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:04:22</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第18回 相手のリストから自分をそっと隠す　LINEの「プレミアムブロック」</title>
     <itunes:title>第18回 相手のリストから自分をそっと隠す　LINEの「プレミアムブロック」</itunes:title>
