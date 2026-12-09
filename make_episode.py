@@ -28,7 +28,12 @@ SOLO_PAUSE = 0.7   # 一人語りの段落の間（秒）
 # 本人の声（ElevenLabs）への指示タグ。Teraco Studio・AIニュースは [calm]（落ち着いて）のまま、
 # スマホニュースだけ [warmly]（あたたかく）にする。2026-10-08 藤崎さんが [calm]／[warmly]／[cheerfully] を
 # 聴き比べて選んだ（「テンションを下げすぎてネガティブな発声になる。通して明るく」）
-ELEVEN_TAG = "[warmly]"
+ELEVEN_TAG = "[calm]"
+# 2026-12-09 藤崎さんが聞き比べ（A' 毎行 warmly／B まとめて warmly／C まとめて calm／D タグなし）で C に決定：
+# 「今までのAIニュースのテンションとスマホニュースは同じテンションがいい。実社会では僕そんなテンション高いタイプじゃない」。
+# 一人語りの回は台詞を1行ずつ送らず、段落をまとめて1回で送り、タグは頭に1回だけ（タグの字数も枠を使うため）。
+# 前の [warmly]・1行ずつの作りは make_episode.py.控え_20261209-calmまとめ前
+MERGE_SEP = "\n\n"   # まとめて送るときの段落の区切り（ElevenLabs が段落の間を取る）
 
 # ─── 読み替え ─────────────────────────────────────────────
 _DIG = "〇一二三四五六七八九"
@@ -143,7 +148,10 @@ def cmd_check(date: str) -> int:
     import voice_ledger
     sys.path.insert(0, str(NEWS_REPO))
     from generate_podcast import preprocess_for_tts
-    sent = voice_ledger.sent_chars([(s, preprocess_for_tts(to_voice(t))) for s, t in lines], ELEVEN_TAG)
+    if all(s == "てらこ先生" for s, _ in lines):     # 一人語り＝まとめて1回で送る（タグは頭に1回）
+        sent = len(ELEVEN_TAG + " " + MERGE_SEP.join(preprocess_for_tts(to_voice(t)) for _, t in lines))
+    else:
+        sent = voice_ledger.sent_chars([(s, preprocess_for_tts(to_voice(t))) for s, t in lines], ELEVEN_TAG)
     cap = voice_ledger.CAPS["スマホニュース"]
     print(f"ElevenLabs に送る字数 {sent} 字（上限 {cap} 字）")
     if sent > cap:
@@ -258,12 +266,80 @@ def cmd_voice(date: str) -> int:
             for f in work.glob("t_*.wav"):
                 f.unlink()
         tag_file.write_text(ELEVEN_TAG + "\n")
-    with open(ep / "work" / "voice.log", "a", encoding="utf-8") as log:
+    if engine == "elevenlabs" and all(s == "てらこ先生" for s, _ in new_lines):
+        with open(ep / "work" / "voice.log", "a", encoding="utf-8") as log:
+            rc = voice_merged(pv, [pv.preprocess_for_tts(t) for _, t in new_lines], ep / "audio.mp3", ep / "times.json", date, log)
+        if rc:
+            return rc
+    else:
+      with open(ep / "work" / "voice.log", "a", encoding="utf-8") as log:
         pv.build(voice_script, ep / "audio.mp3", log)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                 "-of", "csv=p=0", str(ep / "audio.mp3")],
                                capture_output=True, text=True).stdout.strip() or 0)
     print(f"できました {ep / 'audio.mp3'}  {dur / 60:.1f}分")
+    return 0
+
+
+def voice_merged(pv, texts, out_mp3: Path, times_json: Path, date: str, log, kind: str = "") -> int:
+    """一人語りの回を、段落をまとめて1回で ElevenLabs に送って作る（タグは頭に1回・2026-12-09〜）。
+    ページの「読んでいる行が光る」ための行ごとの開始秒は、ElevenLabs の公式の with-timestamps
+    （文字ごとの時刻を音声と一緒に返す）から出して times.json に書く。"""
+    import base64, urllib.request, urllib.error
+    sys.path.insert(0, str(Path.home() / ".openclaw/workspace/terako-sensei"))
+    import video_factory as vf
+    import app as studio
+    sys.path.insert(0, str(Path.home() / "ai-office" / "bin"))
+    import voice_ledger
+    cfg = studio.load_config()
+    body_text = MERGE_SEP.join(texts)
+    sent = ELEVEN_TAG + " " + body_text
+    cap = voice_ledger.CAPS["スマホニュース"]
+    log.write(f"スマホニュース：まとめて1回で送る字数 {len(sent)}字（上限 {cap}）\n"); log.flush()
+    if len(sent) > cap:
+        log.write("上限を超えているので作りません（台本を縮めてから）\n")
+        return 1
+    body = {"text": sent, "model_id": vf.ELEVEN_MODEL.get(cfg.get("elevenlabs_model") or "v4", "eleven_v4"), "language_code": "ja",
+            "voice_settings": {"stability": float(cfg.get("elevenlabs_stability") or 0.7), "similarity_boost": float(cfg.get("elevenlabs_similarity") or 0.85),
+                               "use_speaker_boost": True, "speed": float(cfg.get("elevenlabs_speed") or 0.95)}}
+    dic = (cfg.get("elevenlabs_dict_id") or "").strip()
+    if dic:
+        body["pronunciation_dictionary_locators"] = [{"pronunciation_dictionary_id": dic}]
+    vid = cfg["elevenlabs_voice_id"].strip()
+    req = urllib.request.Request(f"{vf.ELEVEN_URL}/v1/text-to-speech/{vid}/with-timestamps?output_format=mp3_44100_128",
+                                 data=json.dumps(body).encode("utf-8"),
+                                 headers={"xi-api-key": vf._eleven_key(), "Content-Type": "application/json"})
+    try:
+        j = json.loads(urllib.request.urlopen(req, timeout=600).read())
+    except urllib.error.HTTPError as e:
+        log.write(f"ElevenLabs が断りました（{e.code}）: {e.read()[:200].decode('utf-8', 'ignore')}\n")
+        return 1
+    voice_ledger.record("スマホニュース", len(sent), date=date, kind=kind or pv.KIND, note=f"{out_mp3.name}・まとめ送り")
+    work = out_mp3.parent / "work" / "merged"
+    work.mkdir(parents=True, exist_ok=True)
+    raw = work / "eleven.mp3"
+    raw.write_bytes(base64.b64decode(j["audio_base64"]))
+    wav, pcm = work / "eleven.wav", work / "p_merged.wav"
+    af = ["-af", vf.ELEVEN_DENOISE_AF] if cfg.get("elevenlabs_denoise", True) else []
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), *af, "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", str(wav)], check=True)
+    pv.to_pcm(wav, pcm, pv.TERAKO_BOOST_DB)
+    pv.polish(pcm, "てらこ先生")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(pcm), "-ar", "44100", "-ac", "2", "-c:a", "libmp3lame", "-b:a", "80k",
+                    "-write_xing", "1", "-id3v2_version", "3", str(out_mp3)], check=True)
+    # 行ごとの開始秒（文字の位置 → 時刻）。数が合わないときは字数の割合で見積もる
+    al = j.get("alignment") or {}
+    starts = al.get("character_start_times_seconds") or []
+    pos, times = len(ELEVEN_TAG + " "), []
+    total = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out_mp3)],
+                                 capture_output=True, text=True).stdout or 0)
+    for t in texts:
+        if len(starts) == len(sent) and pos < len(starts):
+            times.append(round(starts[pos], 2))
+        else:
+            times.append(round(total * pos / len(sent), 2))
+        pos += len(t) + len(MERGE_SEP)
+    times_json.write_text(json.dumps(times) + "\n")
+    log.write(f"できました {out_mp3}  {total / 60:.1f}分（行の時刻は {'ElevenLabs の文字の時刻' if len(starts) == len(sent) else '字数の割合で見積もり'}）\n")
     return 0
 
 
