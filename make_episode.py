@@ -138,6 +138,18 @@ def cmd_check(date: str) -> int:
         problems.append(f"相づち「{a}」を{mine.count(a)}回使っている（定型に聞こえるので言い方を変える）")
     for a in sorted(set(mine) & set(recent_aizuchi(date)) - repeat_ok):
         problems.append(f"相づち「{a}」は前の回でも使った（毎回同じに聞こえるので言い方を変える）")
+    # 1本の上限（ElevenLabs に送る字数・2026-12-09〜）。文頭のタグ（[warmly]）と読み替え後の文字も数える
+    sys.path.insert(0, str(Path.home() / "ai-office" / "bin"))
+    import voice_ledger
+    sys.path.insert(0, str(NEWS_REPO))
+    from generate_podcast import preprocess_for_tts
+    sent = voice_ledger.sent_chars([(s, preprocess_for_tts(to_voice(t))) for s, t in lines], ELEVEN_TAG)
+    cap = voice_ledger.CAPS["スマホニュース"]
+    print(f"ElevenLabs に送る字数 {sent} 字（上限 {cap} 字）")
+    if sent > cap:
+        problems.append(f"全体が長すぎる：ElevenLabs に送る字数が {sent} 字で、上限 {cap} 字を超えている。"
+                        f"話す文を合計 {int(sum(len(t) for _, t in lines) * cap * 0.94 / sent)} 字以内に縮める"
+                        "（冒頭と締めは残し、例え話・くり返しを削る。事実は変えない）")
     chars = sum(len(t) for _, t in lines)
     est = chars * 0.157 / 60 + len(lines) * 0.45 / 60
     print(f"台詞 {len(lines)} 件・{chars} 字・推定 {est:.1f} 分")
@@ -190,6 +202,7 @@ def cmd_voice(date: str) -> int:
     voice_script.write_text("\n\n".join(f"[{s}] {t}" for s, t in new_lines) + "\n", encoding="utf-8")
     sys.path.insert(0, str(NEWS_REPO))
     import podcast_teraco_voice as pv          # Teraco Voice とミカの結合（AIニュースと共用）
+    pv.PROGRAM = "スマホニュース"              # 声の枠の台帳に書く番組名・1本の上限（2026-12-09〜）
     pv.HERE = ep / "work"                      # 台詞ごとの作業ファイルをこの回のフォルダに置く
     # 一人語り（2026-10-02 から）は段落の間を長めにとる。シニアが聞いた内容を飲み込む間。
     # 作り済みの声はそのまま使い回すので、ここを変えても利用枠は使わない。

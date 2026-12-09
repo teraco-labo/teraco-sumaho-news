@@ -141,7 +141,8 @@ def _json(text: str) -> dict:
 RULES = """\
 # 番組
 「世界一わかりやすいスマホニュース」。スマホ教室TERACO（宮崎県西都市）のてらこ先生が、
-教室の生徒さん（シニア・初心者が中心）に向けて話す、耳で聞く番組。てらこ先生の一人語り。5〜6分（台本1,800〜2,100字）。
+教室の生徒さん（シニア・初心者が中心）に向けて話す、耳で聞く番組。てらこ先生の一人語り。約3分（台本1,000〜1,100字。1,150字を超えない）。
+（2026-12-09 藤崎さんの新しい設計：声の枠に収めるため、ElevenLabs に送る字数で1本1,240字まで。超えると機械検査で止まる）
 
 # 台本の型（この順番）
 1. 冒頭：「みなさん、おはようございます。世界一わかりやすいスマホニュース、てらこ先生です。」
@@ -370,13 +371,15 @@ def build(date: str) -> int:
         ep = factcheck(drafted)
         save(date, ep)
         ok, out = run_check(date)
-        if not ok:
+        for _ in range(2):      # 2026-12-09〜 字数の上限で縮める直しが入るので2回まで
+            if ok:
+                break
             log("機械検査に通らないので直します\n" + out)
             ep = fix(ep, out)
             save(date, ep)
             ok, out = run_check(date)
-            if not ok:
-                raise RuntimeError("台本が機械検査に通りません\n" + out)
+        if not ok:
+            raise RuntimeError("台本が機械検査に通りません\n" + out)
         r = subprocess.run([sys.executable, str(HERE / "make_episode.py"), "voice", date],
                            capture_output=True, text=True)
         log(r.stdout[-1500:])
