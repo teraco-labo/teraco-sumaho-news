@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-10",
+  "number": 20,
+  "title": "第20回 まとめて調べてくれる　スマホの「パスワード点検」を開こう",
+  "description": "今日のテーマ：スマホのパスワード点検（iPhone の「パスワード」アプリの「セキュリティ」、Android の Google パスワード マネージャーの「チェックアップ」）。きっかけのニュース：株式会社パルが2026年12月8日、通販サイト「PAL CLOSET」への不正アクセスで会員情報約960万件が流出したと判断したと公式に発表（第二報）。クレジットカード情報は含まれず、念のためパスワードの変更と、同じパスワードを使っている他サービスでの変更をお願い。",
+  "page": "https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/",
+  "url": "https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/audio.mp3",
+  "size": 1590379,
+  "duration": 159,
+  "ver": "c4959db3"
+ },
+ {
   "date": "2026-12-08",
   "number": 19,
   "title": "第19回 トークでAIに頼める　LINEの新しい「お願い」を使ってみよう",

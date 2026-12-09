@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Tue, 08 Dec 2026 04:08:11 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 04:06:53 +0900</lastBuildDate>
+  <item>
+    <title>第20回 まとめて調べてくれる　スマホの「パスワード点検」を開こう</title>
+    <itunes:title>第20回 まとめて調べてくれる　スマホの「パスワード点検」を開こう</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/</link>
+    <description>今日のテーマ：スマホのパスワード点検（iPhone の「パスワード」アプリの「セキュリティ」、Android の Google パスワード マネージャーの「チェックアップ」）。きっかけのニュース：株式会社パルが2026年12月8日、通販サイト「PAL CLOSET」への不正アクセスで会員情報約960万件が流出したと判断したと公式に発表（第二報）。クレジットカード情報は含まれず、念のためパスワードの変更と、同じパスワードを使っている他サービスでの変更をお願い。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：スマホのパスワード点検（iPhone の「パスワード」アプリの「セキュリティ」、Android の Google パスワード マネージャーの「チェックアップ」）。きっかけのニュース：株式会社パルが2026年12月8日、通販サイト「PAL CLOSET」への不正アクセスで会員情報約960万件が流出したと判断したと公式に発表（第二報）。クレジットカード情報は含まれず、念のためパスワードの変更と、同じパスワードを使っている他サービスでの変更をお願い。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/audio.mp3?v=c4959db3" length="1590379" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-10/audio.mp3</guid>
+    <pubDate>Thu, 10 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:02:39</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第19回 トークでAIに頼める　LINEの新しい「お願い」を使ってみよう</title>
     <itunes:title>第19回 トークでAIに頼める　LINEの新しい「お願い」を使ってみよう</itunes:title>
