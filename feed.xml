@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Thu, 10 Dec 2026 04:06:53 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 04:10:29 +0900</lastBuildDate>
+  <item>
+    <title>第21回 見覚えのないメールはボタンひとつで　Gmailの「迷惑メールを報告」</title>
+    <itunes:title>第21回 見覚えのないメールはボタンひとつで　Gmailの「迷惑メールを報告」</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-15/</link>
+    <description>今日のテーマ：Gmailアプリで、見覚えのないメールを「迷惑メール」として報告する（間違えたときの戻し方も）。きっかけのニュース：。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-15/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：Gmailアプリで、見覚えのないメールを「迷惑メール」として報告する（間違えたときの戻し方も）。きっかけのニュース：。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-15/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-15/audio.mp3?v=a957c141" length="1633481" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-15/audio.mp3</guid>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:02:43</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第20回 まとめて調べてくれる　スマホの「パスワード点検」を開こう</title>
     <itunes:title>第20回 まとめて調べてくれる　スマホの「パスワード点検」を開こう</itunes:title>
