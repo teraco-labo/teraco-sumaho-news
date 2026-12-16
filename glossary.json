@@ -5680,6 +5680,226 @@
       "detail": "ここでは、いらないメールを受信トレイから「迷惑メール」の場所へ移すやり方のことです。",
       "related": [],
       "status": "published"
+    },
+    {
+      "slug": "yahoo-rosen-joho",
+      "term": "Yahoo!路線情報",
+      "reading": "ヤフーろせんじょうほう",
+      "aliases": [],
+      "category": "アプリ",
+      "short": "LINEヤフーの、電車の運行情報を調べられるサービスです。LINEの中でも開けるようになりました。",
+      "detail": "全国の新幹線・有料特急・普通列車の運行情報を、地図の上で確かめられます。遅れや運休のある路線は、種類ごとに色分けされて出てきます。よく使う路線を最大5件まで登録できます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "line-app-tab",
+      "term": "「アプリ」タブ",
+      "reading": "アプリタブ",
+      "aliases": [],
+      "category": "アプリ",
+      "short": "LINEの画面のいちばん下、右のはしにあるボタンです。LINEの中で使える小さなアプリが集まっています。",
+      "detail": "Yahoo!路線情報の公式ブログでは、LINEを開いて画面下の右はしにある「アプリ」タブをタップし、右上の虫めがねから探す手順が案内されています。お気に入りに登録したものは、ここからすぐ開けます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "search-icon",
+      "term": "虫めがねのマーク",
+      "reading": "むしめがねのマーク",
+      "aliases": [],
+      "category": "スマホの基本",
+      "short": "虫めがねの形をしたボタンです。押すと、言葉を入れて探せます。",
+      "detail": "スマホでは、虫めがねの形が「検索」、つまり探すためのボタンの目印としてよく使われます。LINEのアプリタブでは、右上にあります。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "favorite",
+      "term": "お気に入り",
+      "reading": "おきにいり",
+      "aliases": [],
+      "category": "スマホの基本",
+      "short": "よく使うものを、すぐ開けるように登録しておく仕組みです。",
+      "detail": "LINEのミニアプリをお気に入りに登録すると、検索しなくてもアプリタブからすぐ開けます。登録は、ミニアプリを開いて右上の点が縦に3つ並んだボタンからできます。アプリタブの履歴にある☆マークからも登録できます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "train-service-info",
+      "term": "運行情報",
+      "reading": "うんこうじょうほう",
+      "aliases": [],
+      "category": "ことば",
+      "short": "電車が時刻どおりに走っているか、遅れや運休があるかを知らせる情報です。",
+      "detail": "Yahoo!路線情報のLINEミニアプリでは、地図の上の路線をタップすると運行情報のくわしい案内が出てきます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "limited-express",
+      "term": "有料特急",
+      "reading": "ゆうりょうとっきゅう",
+      "aliases": [],
+      "category": "ことば",
+      "short": "乗車券のほかに、特急券などの料金がかかる特急列車のことです。",
+      "detail": "LINEヤフーの発表では、Yahoo!路線情報のLINEミニアプリで、新幹線・有料特急・普通列車の運行情報を確かめられるとしています。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "color-coding",
+      "term": "色分け",
+      "reading": "いろわけ",
+      "aliases": [],
+      "category": "ことば",
+      "short": "種類ごとに色を変えて、ひと目で分かるようにすることです。",
+      "detail": "Yahoo!路線情報のLINEミニアプリでは、遅れや運転見合わせなど、運行情報の種類ごとに路線が色分けされて地図に出てきます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "detour-route",
+      "term": "まわり道のルート",
+      "reading": "まわりみちのルート",
+      "aliases": [],
+      "category": "ことば",
+      "short": "いつもの電車が止まったときに使える、別の行き方のことです。",
+      "detail": "公式の案内では「迂回ルート」と呼ばれています。運行情報の案内から、別の行き方を調べられます。「Yahoo!乗換案内」のアプリがあればそちらで、無ければホームページ版のYahoo!路線情報で開きます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "yahoo-norikae-annai",
+      "term": "Yahoo!乗換案内",
+      "reading": "ヤフーのりかえあんない",
+      "aliases": [],
+      "category": "アプリ",
+      "short": "LINEヤフーの、電車の乗りかえを調べるアプリです。",
+      "detail": "Yahoo!路線情報のLINEミニアプリから、遅延・運休のお知らせ（通知）の設定へ進むと、このアプリで設定します。アプリが入っていないときは、アプリを入れるお店の画面が開きます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "web-version",
+      "term": "ホームページの形",
+      "reading": "ホームページのかたち",
+      "aliases": [],
+      "category": "インターネット",
+      "short": "アプリを入れずに、インターネットの画面で開く形のことです。",
+      "detail": "まわり道のルートを調べるとき、「Yahoo!乗換案内」のアプリが入っていなければ、Web版のYahoo!路線情報が開きます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "registered-lines",
+      "term": "よく乗る路線",
+      "reading": "よくのるろせん",
+      "aliases": [],
+      "category": "ことば",
+      "short": "ふだんよく使う電車の線のことです。登録しておくと、すぐ確かめられます。",
+      "detail": "Yahoo!路線情報のLINEミニアプリでは、よく使う路線を最大5件まで登録できます。登録した路線だけを地図に出すこともできます。ふだんどおり走っている路線も、検索して登録できます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "habit",
+      "term": "習慣",
+      "reading": "しゅうかん",
+      "aliases": [],
+      "category": "ことば",
+      "short": "ふだん、くり返して自然にすることです。",
+      "detail": "お出かけ前にYahoo!路線情報をのぞいてみる、などの小さなことを続けると、スマホが身近な道具になっていきます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-522",
+      "term": "アプリタブ",
+      "reading": "",
+      "aliases": [],
+      "category": "ことば",
+      "short": "LINEの画面のいちばん下に並ぶボタンのうち、「アプリ」と書かれたところです。LINEの中で使えるいろいろなサービスが並んでいます。",
+      "detail": "LINEの画面のいちばん下に並ぶボタンのうち、「アプリ」と書かれたところです。LINEの中で使えるいろいろなサービスが並んでいます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-523",
+      "term": "運休",
+      "reading": "ウンキュウ",
+      "aliases": [],
+      "category": "ことば",
+      "short": "電車などが、その日の運転を取りやめることです。",
+      "detail": "電車などが、その日の運転を取りやめることです。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-524",
+      "term": "路線",
+      "reading": "ロセン",
+      "aliases": [],
+      "category": "ことば",
+      "short": "電車が走る、決まった道すじのことです。「〇〇線」のように名前が付いています。",
+      "detail": "電車が走る、決まった道すじのことです。「〇〇線」のように名前が付いています。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-525",
+      "term": "虫めがね",
+      "reading": "ムシメガネ",
+      "aliases": [],
+      "category": "ことば",
+      "short": "物を大きく見る道具です。スマホでは「探す」ためのボタンの絵として使われます。",
+      "detail": "物を大きく見る道具です。スマホでは「探す」ためのボタンの絵として使われます。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-526",
+      "term": "新幹線",
+      "reading": "シンカンセン",
+      "aliases": [],
+      "category": "ことば",
+      "short": "大きな町と町の間を速く走る、JRの特別な列車です。",
+      "detail": "大きな町と町の間を速く走る、JRの特別な列車です。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-527",
+      "term": "普通列車",
+      "reading": "フツウレッシャ",
+      "aliases": [],
+      "category": "ことば",
+      "short": "特急料金のいらない列車のことです。各駅停車などがこれにあたります。",
+      "detail": "特急料金のいらない列車のことです。各駅停車などがこれにあたります。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-528",
+      "term": "遅れのお知らせ",
+      "reading": "",
+      "aliases": [],
+      "category": "ことば",
+      "short": "登録した路線に遅れが出たとき、スマホに届く知らせです。この設定は「Yahoo!乗換案内」のアプリで行います。",
+      "detail": "登録した路線に遅れが出たとき、スマホに届く知らせです。この設定は「Yahoo!乗換案内」のアプリで行います。",
+      "related": [],
+      "status": "published"
+    },
+    {
+      "slug": "term-529",
+      "term": "お気に入りに登録",
+      "reading": "",
+      "aliases": [],
+      "category": "ことば",
+      "short": "よく使うものに印をつけて、次からすぐ開けるようにしておくことです。",
+      "detail": "よく使うものに印をつけて、次からすぐ開けるようにしておくことです。",
+      "related": [],
+      "status": "published"
     }
   ]
 }

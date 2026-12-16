@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Tue, 15 Dec 2026 04:10:29 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 04:04:47 +0900</lastBuildDate>
+  <item>
+    <title>第22回 電車の様子をLINEでひと目で　「Yahoo!路線情報」を開こう</title>
+    <itunes:title>第22回 電車の様子をLINEでひと目で　「Yahoo!路線情報」を開こう</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-17/</link>
+    <description>今日のテーマ：LINEの「アプリ」タブから「Yahoo!路線情報」を開いて、お気に入りに登録する。きっかけのニュース：LINEヤフーが2026年12月16日、LINEの中で使える「Yahoo!路線情報」のLINEミニアプリの提供開始を発表。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-17/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：LINEの「アプリ」タブから「Yahoo!路線情報」を開いて、お気に入りに登録する。きっかけのニュース：LINEヤフーが2026年12月16日、LINEの中で使える「Yahoo!路線情報」のLINEミニアプリの提供開始を発表。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-17/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-17/audio.mp3?v=5a2b0fab" length="1611015" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-17/audio.mp3</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:02:41</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第21回 見覚えのないメールはボタンひとつで　Gmailの「迷惑メールを報告」</title>
     <itunes:title>第21回 見覚えのないメールはボタンひとつで　Gmailの「迷惑メールを報告」</itunes:title>
