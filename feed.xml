@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Tue, 22 Dec 2026 04:07:21 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 04:07:33 +0900</lastBuildDate>
+  <item>
+    <title>第24回 お正月に家族で練習　スマホの「災害用伝言板」</title>
+    <itunes:title>第24回 お正月に家族で練習　スマホの「災害用伝言板」</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-24/</link>
+    <description>今日のテーマ：災害用伝言板を開いて、体験の日に家族と登録・確認を練習する。きっかけのニュース：KDDIが2026年12月15日に発表：12月22日から、auの災害用伝言板をUQ mobileとpovoの人も使えるようになり、安否お知らせメールの送り主が「dengon@saigai.au.com」になった。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-24/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：災害用伝言板を開いて、体験の日に家族と登録・確認を練習する。きっかけのニュース：KDDIが2026年12月15日に発表：12月22日から、auの災害用伝言板をUQ mobileとpovoの人も使えるようになり、安否お知らせメールの送り主が「dengon@saigai.au.com」になった。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-24/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-24/audio.mp3?v=c35ff728" length="1674232" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-24/audio.mp3</guid>
+    <pubDate>Thu, 24 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:02:47</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第23回 アプリは決まったお店から　入れる場所を決めて身を守ろう</title>
     <itunes:title>第23回 アプリは決まったお店から　入れる場所を決めて身を守ろう</itunes:title>
