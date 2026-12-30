@@ -19,7 +19,22 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <itunes:category text="Education"><itunes:category text="How To"/></itunes:category>
-  <lastBuildDate>Tue, 29 Dec 2026 04:05:37 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 04:05:05 +0900</lastBuildDate>
+  <item>
+    <title>第26回 お店のアプリからすっきり　スマホの「アプリの更新」をやってみよう</title>
+    <itunes:title>第26回 お店のアプリからすっきり　スマホの「アプリの更新」をやってみよう</itunes:title>
+    <link>https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-31/</link>
+    <description>今日のテーマ：App StoreとPlayストアから、アプリを自分で更新する。きっかけのニュース：楽天モバイルが12月26日、iPhoneのiOSを最新の状態に更新するよう公式に呼びかけ（12月29日に内容を更新）。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-31/ ／ 公式LINE → https://lin.ee/WACibGu</description>
+    <itunes:summary>今日のテーマ：App StoreとPlayストアから、アプリを自分で更新する。きっかけのニュース：楽天モバイルが12月26日、iPhoneのiOSを最新の状態に更新するよう公式に呼びかけ（12月29日に内容を更新）。 文字で読む（むずかしい言葉の説明つき）→ https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-31/ ／ 公式LINE → https://lin.ee/WACibGu</itunes:summary>
+    <enclosure url="https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-31/audio.mp3?v=4985a3d7" length="1783162" type="audio/mpeg"/>
+    <guid isPermaLink="false">https://teraco-labo.github.io/teraco-sumaho-news/episodes/2026-12-31/audio.mp3</guid>
+    <pubDate>Thu, 31 Dec 2026 06:00:00 +0900</pubDate>
+    <itunes:author>てらこ先生</itunes:author>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:duration>00:02:58</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>第25回 知らない番号の電話はスマホが受付係　「着信の見分け」を使ってみよう</title>
     <itunes:title>第25回 知らない番号の電話はスマホが受付係　「着信の見分け」を使ってみよう</itunes:title>
